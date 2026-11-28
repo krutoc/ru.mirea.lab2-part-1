@@ -10,7 +10,6 @@ public class MovablePoint implements Movable {
         this.xSpeed = xSpeed;
         this.ySpeed = ySpeed;
     }
-    @Override
     public void moveUp() {
         y -= ySpeed;
     }
